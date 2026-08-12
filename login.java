@@ -6,7 +6,7 @@ public class Login {
         Scanner sc = new Scanner(System.in);
 
         String correctUsername = "admin";
-        String correctPassword = "1234";
+        String correctPassword = "56789";
 
         System.out.print("Enter username: ");
         String username = sc.nextLine();
